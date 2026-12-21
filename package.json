@@ -32,7 +32,7 @@
   "author": "Grant Birkinbine",
   "license": "MIT",
   "dependencies": {
-    "parse-git-diff": "0.0.20"
+    "parse-git-diff": "0.1.0"
   },
   "devDependencies": {
     "@types/node": "26.6.5",
